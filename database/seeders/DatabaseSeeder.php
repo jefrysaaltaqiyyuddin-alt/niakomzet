@@ -130,5 +130,7 @@ class DatabaseSeeder extends Seeder
                 }
             }
         }
+
+        $this->call(ProductCatalogSeeder::class);
     }
 }
