@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" fill="none">
+  <rect width="160" height="120" rx="16" fill="#FEF3C7"/>
+  <circle cx="80" cy="40" r="24" fill="#FFFFFF" fill-opacity="0.85"/>
+  <path d="M68 28H92L95 52C95 55 88 57 80 57C72 57 65 55 65 52L68 28Z" fill="#D97706" fill-opacity="0.2" stroke="#D97706" stroke-width="2.2"/><path d="M72 28L70 22H90L88 28" stroke="#D97706" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="80" y="90" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#92400E">Beras Premium</text>
+  <rect x="46" y="102" width="68" height="13" rx="6.5" fill="#D97706"/>
+  <text x="80" y="111.5" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="bold" fill="#FFFFFF">1 kg</text>
+</svg>

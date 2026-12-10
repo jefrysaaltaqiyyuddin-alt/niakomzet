@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="24" fill="#FEE2E2"/>
+  <path d="M40 36H80L84 94C84 97 81 100 78 100H42C39 100 36 97 36 94L40 36Z" fill="#451A03" stroke="#991B1B" stroke-width="3"/>
+  <rect x="48" y="22" width="24" height="14" rx="3" fill="#DC2626"/>
+  <rect x="44" y="54" width="32" height="26" rx="4" fill="#FEF2F2"/>
+  <text x="60" y="70" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#991B1B">KECAP</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="24" fill="#DBEAFE"/>
+  <rect x="34" y="26" width="52" height="72" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="3"/>
+  <path d="M34 44H86" stroke="#2563EB" stroke-width="3"/>
+  <polygon points="60,52 72,74 48,74" fill="#93C5FD" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="60" y="90" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="bold" fill="#1D4ED8">TERIGU 1KG</text>
+</svg>
